@@ -1,0 +1,41 @@
+/* style.css — page frame for Ember Canyon GP: a dark room around the canvas so
+   the desert light inside the game does the talking. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #17110b;
+  min-height: 100vh;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 100vh;
+  padding: 18px 12px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #c98a4b;
+  border: 3px solid #2b1d10;
+  border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+
+#hint {
+  margin: 0;
+  color: rgba(245, 226, 190, 0.66);
+  font: 14px system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
